@@ -3,3 +3,4 @@
 - [3] feat: integrate lightweight eBPF system call telemetry stub
 - [4] build: streamline Makefile targets for Debian packaging
 - [5] test: expand unit test suite for native system wrappers
+- [6] docs: update NLnet grant milestone technical documentation
