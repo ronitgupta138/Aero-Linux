@@ -1,0 +1,1 @@
+- [1] sys: harden systemd service unit security parameters
