@@ -1,1 +1,2 @@
 - [1] sys: harden systemd service unit security parameters
+- [2] ui: refine GTK3 developer workspace application styling
