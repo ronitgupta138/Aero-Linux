@@ -1,2 +1,3 @@
 - [1] sys: harden systemd service unit security parameters
 - [2] ui: refine GTK3 developer workspace application styling
+- [3] feat: integrate lightweight eBPF system call telemetry stub
