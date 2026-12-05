@@ -3,3 +3,4 @@
 - feat(pkg): Debian v1.4.1 packaging
 - refactor(core): shell completion generation
 - test(unit): system app unit tests
+- docs(readme): v1.5-Pulsar roadmap
