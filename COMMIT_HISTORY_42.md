@@ -1,1 +1,2 @@
 - feat(sys): eBPF telemetry collector
+- feat(ui): GTK3 dark mode styling & compositor
