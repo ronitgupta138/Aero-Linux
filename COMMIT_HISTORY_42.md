@@ -1,2 +1,3 @@
 - feat(sys): eBPF telemetry collector
 - feat(ui): GTK3 dark mode styling & compositor
+- feat(pkg): Debian v1.4.1 packaging
