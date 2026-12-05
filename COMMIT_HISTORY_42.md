@@ -2,3 +2,4 @@
 - feat(ui): GTK3 dark mode styling & compositor
 - feat(pkg): Debian v1.4.1 packaging
 - refactor(core): shell completion generation
+- test(unit): system app unit tests
