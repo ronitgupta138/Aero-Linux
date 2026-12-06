@@ -8,3 +8,4 @@
 - feat(power): configure TLP power-save profile and ASUS EC battery threshold
 - fix(storage): improve Btrfs immutable snapshot rollback reliability
 - feat(audio): tune PipeWire low-latency pro-audio quantum buffers
+- docs(man): add comprehensive man pages for aero CLI suite
