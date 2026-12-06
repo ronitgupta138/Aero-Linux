@@ -13,3 +13,4 @@
 - feat(sandbox): integrate Landlock LSM filesystem sandboxing for apps
 - refactor(cli): streamline shell completions for bash, zsh, and fish
 - chore(makefile): add clean build targets and CI validation checks
+- docs(portal): update live GitHub Pages developer portal documentation
