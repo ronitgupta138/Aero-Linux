@@ -7,3 +7,4 @@
 - test(deb): verify automated Debian package build and dependency resolution
 - feat(power): configure TLP power-save profile and ASUS EC battery threshold
 - fix(storage): improve Btrfs immutable snapshot rollback reliability
+- feat(audio): tune PipeWire low-latency pro-audio quantum buffers
