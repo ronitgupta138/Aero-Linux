@@ -5,3 +5,4 @@
 - docs(specs): publish Linux cgroups v2 unified hierarchy architecture guide
 - refactor(gtk): optimize 59 native developer applications for sub-350MB idle RAM
 - test(deb): verify automated Debian package build and dependency resolution
+- feat(power): configure TLP power-save profile and ASUS EC battery threshold
