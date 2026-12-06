@@ -1,1 +1,2 @@
 - feat(zram): optimize ZSTD dynamic recompression parameters for 7.5GB zRAM
+- feat(ebpf): add BPF LSM security instrumentation and syscall tracing
