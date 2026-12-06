@@ -9,3 +9,4 @@
 - fix(storage): improve Btrfs immutable snapshot rollback reliability
 - feat(audio): tune PipeWire low-latency pro-audio quantum buffers
 - docs(man): add comprehensive man pages for aero CLI suite
+- test(unit): expand test suite to 133/133 passing unit tests
