@@ -6,3 +6,4 @@
 - refactor(gtk): optimize 59 native developer applications for sub-350MB idle RAM
 - test(deb): verify automated Debian package build and dependency resolution
 - feat(power): configure TLP power-save profile and ASUS EC battery threshold
+- fix(storage): improve Btrfs immutable snapshot rollback reliability
