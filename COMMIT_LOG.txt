@@ -2,3 +2,4 @@
 - feat(ebpf): add BPF LSM security instrumentation and syscall tracing
 - perf(wayland): reduce compositor input latency and fractional scaling
 - feat(microvm): add KVM memory slot ballooning for ephemeral isolation
+- docs(specs): publish Linux cgroups v2 unified hierarchy architecture guide
