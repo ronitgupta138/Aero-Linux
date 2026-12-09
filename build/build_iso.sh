@@ -210,7 +210,7 @@ Architecture: x86_64
 Base: Debian/Ubuntu Minimal Base
 Desktop: Wayland / Sway (Dual Desktop Engine)
 Default User: aero (Password: aero)
-Live Web Portal: https://ronitgupta138.github.io/aero-linux/
+Live Web Portal: https://ronitgupta138.github.io/Aero-Linux/
 Source Repository: https://github.com/ronitgupta138/aero-linux
 Issue Tracker: https://github.com/ronitgupta138/aero-linux/issues
 License: MIT License

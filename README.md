@@ -12,8 +12,8 @@
 ### **The Ultra-Lean AI & High-Performance Developer Operating System**
 
 [![GitHub Stars](https://img.shields.io/github/stars/ronitgupta138/Aero-Linux?style=flat-square&logo=github&color=0891b2)](https://github.com/ronitgupta138/Aero-Linux/stargazers)
-[![Web Portal](https://img.shields.io/badge/Web_Portal-Live_Portal-0891b2.svg?style=flat-square)](https://ronitgupta138.github.io/aero-linux/)
-[![Release](https://img.shields.io/badge/Release-v1.5.0--Pulsar-0284c7.svg?style=flat-square)](https://github.com/ronitgupta138/aero-linux/releases)
+[![Web Portal](https://img.shields.io/badge/Web_Portal-Live_Portal-0891b2.svg?style=flat-square)](https://ronitgupta138.github.io/Aero-Linux/)
+[![Release](https://img.shields.io/badge/Release-v1.5.0--Pulsar-0284c7.svg?style=flat-square)](https://github.com/ronitgupta138/Aero-Linux/releases)
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub_Sponsors-ea4aaa.svg?style=flat-square&logo=githubsponsors)](https://github.com/sponsors/ronitgupta138)
 [![AlternativeTo](https://img.shields.io/badge/AlternativeTo-Listed-2563eb.svg?style=flat-square&logo=linux)](https://alternativeto.net/software/aero-linux/about/?utm_source=badge&utm_medium=referral)
 [![CI](https://github.com/aero-linux/aero-linux/actions/workflows/ci.yml/badge.svg)](https://github.com/aero-linux/aero-linux/actions/workflows/ci.yml)
